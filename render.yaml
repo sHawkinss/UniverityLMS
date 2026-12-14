@@ -1,5 +1,30 @@
 services:
   - type: web
+    name: university-lms-ai
+    runtime: python
+    plan: free
+    region: singapore
+    rootDir: ai-service
+    buildCommand: pip install --no-cache-dir -r requirements-cloud.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.7"
+      - key: EMBEDDING_PROVIDER
+        value: gemini
+      - key: RAG_RETRIEVAL_STRATEGY
+        value: hybrid
+      - key: AI_INTERNAL_API_KEY
+        sync: false
+      - key: QDRANT_URL
+        sync: false
+      - key: QDRANT_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+
+  - type: web
     name: university-lms
     runtime: node
     plan: free
@@ -20,9 +45,9 @@ services:
         value: "120000"
       - key: JWT_SECRET
         generateValue: true
-      - key: MONGO_URI
-        sync: false
       - key: AI_SERVICE_URL
+        value: ""
+      - key: MONGO_URI
         sync: false
       - key: AI_INTERNAL_API_KEY
         sync: false

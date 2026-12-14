@@ -4,12 +4,6 @@ from math import exp, isfinite
 from time import perf_counter
 from typing import Protocol, Sequence
 
-import torch
-from transformers import (
-    AutoModelForSequenceClassification,
-    AutoTokenizer,
-)
-
 from app.services.rag_config import (
     DEFAULT_RERANKER_BATCH_SIZE,
     DEFAULT_RERANKER_MAX_LENGTH,
@@ -127,6 +121,19 @@ class TransformersCrossEncoderScorer:
         if not isinstance(model_name, str) or not model_name.strip():
             raise ValueError("Reranker model name must not be empty.")
 
+        try:
+            import torch
+            from transformers import (
+                AutoModelForSequenceClassification,
+                AutoTokenizer,
+            )
+        except ImportError as exc:
+            raise RerankerModelLoadError(
+                "Cross-encoder reranker requires torch and transformers. "
+                "Set RAG_RETRIEVAL_STRATEGY=hybrid or dense when running lightweight cloud mode."
+            ) from exc
+
+        self._torch = torch
         self.model_name = model_name.strip()
         self.device = torch.device(device)
 
@@ -185,7 +192,7 @@ class TransformersCrossEncoderScorer:
         sorted_scores: list[float] = []
 
         try:
-            with torch.inference_mode():
+            with self._torch.inference_mode():
                 for start in range(0, len(order), batch_size):
                     batch_indices = order[start:start + batch_size]
                     queries = [pairs[idx][0] for idx in batch_indices]

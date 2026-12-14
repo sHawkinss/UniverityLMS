@@ -1,0 +1,18 @@
+# Lightweight cloud dependencies for Render Free (512 MB RAM) using EMBEDDING_PROVIDER=gemini
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+pydantic==2.14.4
+httpx==0.29.0
+python-dotenv==1.2.4
+
+# Document Parsing (PDF, DOCX, PPTX)
+pymupdf==2.2
+python-docx==1.2.0
+python-pptx==1.0.2
+
+# Vector Database (Qdrant Cloud)
+qdrant-client==1.19.1
+
+# LLM & Cloud Embeddings (Gemini)
+google-genai==3.6.1
