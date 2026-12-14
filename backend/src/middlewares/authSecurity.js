@@ -2,7 +2,10 @@ import { createHash } from 'node:crypto';
 import AuthRateLimit from '../models/AuthRateLimit.js';
 import { authError } from '../config/auth.js';
 export function allowedOrigins() {
-  return (process.env.CLIENT_ORIGIN || 'http://localhost:5173').split(',').map((value) => value.trim());
+  return (process.env.CLIENT_ORIGIN || process.env.RENDER_EXTERNAL_URL || 'http://localhost:5173')
+    .split(',')
+    .map((value) => value.trim().replace(/\/+$/, ''))
+    .filter(Boolean);
 }
 export function protectMutation(req, res, next) {
   if (['GET', 'HEAD', 'OPTIONS'].includes(req.method)) return next();

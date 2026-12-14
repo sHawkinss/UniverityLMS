@@ -19,6 +19,7 @@ app.include_router(ingestion_router)
 app.include_router(rag_router)
 app.include_router(quiz_router)
 
+@app.get("/")
 @app.get("/health")
 def health_check():
     return {

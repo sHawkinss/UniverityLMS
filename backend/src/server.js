@@ -1,6 +1,7 @@
 import "dotenv/config";
 import express from "express";
 import cors from "cors";
+import { existsSync } from "node:fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import mongoose from "mongoose";
@@ -13,11 +14,15 @@ import { allowedOrigins, protectMutation } from './middlewares/authSecurity.js';
 import { jwtSecret } from './config/auth.js';
 import { verifyAuthStorage } from './scripts/migrateAuth.js';
 import { ensureAiIndexStorage, startAiSyncWorker } from './services/aiSyncWorker.js';
+import { ensureBundledMaterialsPresent } from './utils/materialStorage.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const app = express();
+if (process.env.NODE_ENV === "production" || process.env.TRUST_PROXY === "1") {
+  app.set("trust proxy", 1);
+}
 
 app.use(
   cors({
@@ -66,6 +71,28 @@ app.use("/api/student", studentRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/instructor', instructorRoutes);
 
+const frontendDistPath = path.resolve(__dirname, "../../frontend/dist");
+const frontendIndexPath = path.join(frontendDistPath, "index.html");
+const shouldServeFrontend =
+  (process.env.SERVE_FRONTEND === "true" || process.env.NODE_ENV === "production") &&
+  existsSync(frontendIndexPath);
+
+if (shouldServeFrontend) {
+  app.use(express.static(frontendDistPath));
+  app.use((req, res, next) => {
+    if (
+      req.method !== "GET" ||
+      req.path === "/api" ||
+      req.path.startsWith("/api/") ||
+      req.path.startsWith("/uploads/") ||
+      req.path.startsWith("/demo-assets/")
+    ) {
+      return next();
+    }
+    res.sendFile(frontendIndexPath);
+  });
+}
+
 // 404 handler for unknown routes
 app.use((req, res) => {
   res.status(404).json({
@@ -93,6 +120,7 @@ const startServer = async () => {
   await connectDB();
   await verifyAuthStorage();
   await ensureAiIndexStorage();
+  await ensureBundledMaterialsPresent();
   startAiSyncWorker();
 
   app.listen(PORT, () => {
