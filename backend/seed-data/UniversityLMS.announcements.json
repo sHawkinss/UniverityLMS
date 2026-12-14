@@ -1,0 +1,326 @@
+[
+  {
+    "_id": {
+      "$oid": "0e02ff9226daa85d315c31a5"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Welcome to Web Development. Please review the syllabus and course materials.",
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1790413200000"
+      }
+    },
+    "title": "Welcome to Web Development"
+  },
+  {
+    "_id": {
+      "$oid": "28f0fae447f6aeec79394b0c"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please keep track of assignment deadlines and quiz schedules in the system.",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792573200000"
+      }
+    },
+    "title": "Course Schedule and Updates"
+  },
+  {
+    "_id": {
+      "$oid": "6b07d388db9136a2bc590b49"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "title": "Kiểm tra vào 27/11/2026",
+    "content": "vào ngày 27/11 chúng ta có bài kiểm tra, các em chuẩn bị kỹ lưỡng nhé",
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1795675016637"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad911e2ab8b0b1824a608"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "title": "Week 01–02 — Array and stack lab checklist",
+    "content": "Start with the Week 01 notes, then implement the dynamic array and show one resize, one middle insertion, and one invalid index. In Week 02, include a stack trace for a mismatched bracket and record how the circular queue wraps. Submit source code together with sample output so the steps can be reproduced.\n\nWeek 01 closes January 10 and Week 02 closes January 17 at 23:59 Vietnam time. The companion quizzes are already open.",
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796921617957"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad912e2ab8b0b1824a609"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "title": "Week 03–04 — BST traversal and campus routes",
+    "content": "For Week 03, show the in-order traversal of your binary search tree and explain what happens when keys arrive in sorted order. For Week 04, your BFS output should show the route, the number of edges, and a clear result when no route exists. Test the case where the source and destination are the same.\n\nWeek 03 closes January 24 and Week 04 closes January 31 at 23:59 Vietnam time.",
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796921618179"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad912e2ab8b0b1824a60a"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "title": "Week 01–02 — Wallet and shape report expectations",
+    "content": "Start with an encapsulated Wallet and demonstrate that rejected operations leave the balance unchanged. In the shape report, iterate over Shape objects and use the shared area() contract. Include code, sample output, and the boundary cases you checked.\n\nWeek 01 closes January 10 and Week 02 closes January 17 at 23:59 Vietnam time.",
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796921618610"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad912e2ab8b0b1824a60b"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "title": "Week 03–04 — Notification tests and checkout refactor",
+    "content": "In Week 03, a recording notifier is enough to verify that one valid registration sends one notice and a duplicate sends none. For Week 04, run the same tests before and after extracting PricingPolicy. Include the checkout totals for 99, 100, and 101 so the exact fee boundary is visible.\n\nWeek 03 closes January 24 and Week 04 closes January 31 at 23:59 Vietnam time.",
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796921618823"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6e78ae8c1c9c9c2c001b9ed1"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Welcome to Database Systems. Please review the syllabus and course materials.",
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1790413200000"
+      }
+    },
+    "title": "Welcome to Database Systems"
+  },
+  {
+    "_id": {
+      "$oid": "8e475fb16e4ada8009274d16"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Welcome to Software Engineering. Please review the syllabus and course materials.",
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1790413200000"
+      }
+    },
+    "title": "Welcome to Software Engineering"
+  },
+  {
+    "_id": {
+      "$oid": "942c24736bb8032e4fcff786"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Welcome to Programming Techniques. Please review the syllabus and course materials.",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1790413200000"
+      }
+    },
+    "title": "Welcome to Programming Techniques"
+  },
+  {
+    "_id": {
+      "$oid": "a46c3f96b668d79afded4f53"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please keep track of assignment deadlines and quiz schedules in the system.",
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792573200000"
+      }
+    },
+    "title": "Course Schedule and Updates"
+  },
+  {
+    "_id": {
+      "$oid": "b060d7839adfdf738c05994a"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please keep track of assignment deadlines and quiz schedules in the system.",
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792573200000"
+      }
+    },
+    "title": "Course Schedule and Updates"
+  },
+  {
+    "_id": {
+      "$oid": "b46ddcd07129d7c37bf07c70"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Welcome to Computer Networks. Please review the syllabus and course materials.",
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1790413200000"
+      }
+    },
+    "title": "Welcome to Computer Networks"
+  },
+  {
+    "_id": {
+      "$oid": "b52e7c311faa2debf5dd6c8f"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please keep track of assignment deadlines and quiz schedules in the system.",
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792573200000"
+      }
+    },
+    "title": "Course Schedule and Updates"
+  },
+  {
+    "_id": {
+      "$oid": "d0f0ed3934350ce6d3cd0ada"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please keep track of assignment deadlines and quiz schedules in the system.",
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792573200000"
+      }
+    },
+    "title": "Course Schedule and Updates"
+  },
+  {
+    "_id": {
+      "$oid": "d7a4385e49015a1f30bcb961"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Welcome to Introduction to Artificial Intelligence. Please review the syllabus and course materials.",
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1790413200000"
+      }
+    },
+    "title": "Welcome to Introduction to Artificial Intelligence"
+  },
+  {
+    "_id": {
+      "$oid": "d8fee880dd6af5a41d68cf1f"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please keep track of assignment deadlines and quiz schedules in the system.",
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792573200000"
+      }
+    },
+    "title": "Course Schedule and Updates"
+  },
+  {
+    "_id": {
+      "$oid": "ec3e915db5a293bbc50569d5"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Welcome to Discrete Mathematics. Please review the syllabus and course materials.",
+    "courseId": {
+      "$oid": "0751f894c79d315d601ac716"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1780390800000"
+      }
+    },
+    "title": "Welcome to Discrete Mathematics"
+  }
+]

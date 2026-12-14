@@ -1,0 +1,21 @@
+[
+  {
+    "_id": {
+      "$oid": "6b07d3a37ced8e5e5dd3ed3a"
+    },
+    "announcementId": {
+      "$oid": "6b07d388db9136a2bc590b49"
+    },
+    "studentId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "readAt": {
+      "$date": {
+        "$numberLong": "1795675043335"
+      }
+    }
+  }
+]

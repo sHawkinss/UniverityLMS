@@ -1,0 +1,58 @@
+.error-page {
+  min-height: 100dvh;
+  background-color: var(--color-page);
+  color: var(--color-text);
+  display: flex;
+}
+
+.error-main {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+}
+
+.error-card {
+  width: min(100%, 460px);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-panel);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.error-code {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--color-text-strong);
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.error-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.error-card h1 {
+  font-size: 20px;
+  margin: 4px 0 0;
+}
+
+.error-description {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--color-text);
+  margin: 4px 0 0;
+}
+
+.error-actions {
+  margin-top: 14px;
+  display: flex;
+}

@@ -1,0 +1,884 @@
+[
+  {
+    "_id": {
+      "$oid": "01f9de1a9c9a64b5783312ec"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Database Systems materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "87f4d171dbd52c36af4ed303"
+    },
+    "senderId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02be363e3a56025887a88bdd"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Database Systems?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "senderId": {
+      "$oid": "b35d5047b34f766ef9f763df"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793613600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0608f5a34d82616fe47252e9"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Programming Techniques?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "senderId": {
+      "$oid": "cffd31b345ac41ac48e5b2a9"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0f08ec3f282c6a18652608d7"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Web Development materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "977bb853db6d8895beca75c7"
+    },
+    "senderId": {
+      "$oid": "8bc71250e4ba1854ce16e5fe"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793614200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "19047b99c187c9eb849e2f67"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Database Systems materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "b35d5047b34f766ef9f763df"
+    },
+    "senderId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793614200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1b06b8a36dc64b3a4c6213c8"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Programming Techniques materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "cffd31b345ac41ac48e5b2a9"
+    },
+    "senderId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2b02520e36c693d2ef131704"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Computer Networks materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "b974e5e4bdfe6d893e374f0c"
+    },
+    "senderId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793614200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "313ba3712f7b5f337613206d"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Web Development materials; if you still have questions, feel free to send specific details.",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "87f4d171dbd52c36af4ed303"
+    },
+    "senderId": {
+      "$oid": "8bc71250e4ba1854ce16e5fe"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527800000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "32790bd8309715058834c5f8"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Programming Techniques materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "48292c7e124c0b3b0a923a23"
+    },
+    "senderId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793614200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "353188f7d820d8f0f51812e9"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Programming Techniques materials; if you still have questions, feel free to send specific details.",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "senderId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527800000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3b2fdc5ab84673871d709f05"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Software Engineering?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "31f68ca2415976ec62af0948"
+    },
+    "senderId": {
+      "$oid": "15b4872065193f457d7799c7"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "52b8f9ddfa3c31cf4f1e608b"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Programming Techniques?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "senderId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "559da2a48e352bbab9a891a2"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Computer Networks?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "senderId": {
+      "$oid": "b974e5e4bdfe6d893e374f0c"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793613600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5a94ae101eeffbeb4dabcaff"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Computer Networks?",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "senderId": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "63b0c691598c212102abc71d"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Database Systems?",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "senderId": {
+      "$oid": "87f4d171dbd52c36af4ed303"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "64b6752cfc888d65010a9864"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Database Systems?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "senderId": {
+      "$oid": "cffd31b345ac41ac48e5b2a9"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a2b8554c8fceb865eaa4926"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Software Engineering materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "d6b25dcd8bfaf73a904486b5"
+    },
+    "senderId": {
+      "$oid": "31f68ca2415976ec62af0948"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793614200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad913e2ab8b0b1824a60c"
+    },
+    "senderId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "recipientId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "content": "Hi David, for the DSA201 Week 01 dynamic array assignment, should I include the capacity after each operation or just after the first resize?",
+    "isRead": true,
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1796921619178"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad913e2ab8b0b1824a60d"
+    },
+    "senderId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "recipientId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "content": "Hi Alice. Include the capacity before and after the first resize and show the array after a middle insertion. A short trace is enough. Add one invalid-index test and explain why appending is O(1) amortized.",
+    "isRead": true,
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1796921619552"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad913e2ab8b0b1824a60e"
+    },
+    "senderId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "recipientId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "content": "Got it. For OOP201 Week 03, can I use a recording notifier in my tests instead of sending an actual email?",
+    "isRead": true,
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1796921619906"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad914e2ab8b0b1824a60f"
+    },
+    "senderId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "recipientId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "content": "Yes. Use the recording notifier to show that a valid registration produces one message and a duplicate produces none. The test can verify the count and message text without sending email.",
+    "isRead": true,
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1796921620257"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad914e2ab8b0b1824a610"
+    },
+    "senderId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "recipientId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "content": "Thanks. I'll include those two test outputs with my OOP201 submission. For the DSA201 quiz, is the time limit measured from the moment I click Start?",
+    "isRead": true,
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1796921620618"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad914e2ab8b0b1824a611"
+    },
+    "senderId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "recipientId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "content": "That's right. The DSA201 Week 01 quiz gives you 15 minutes from Start, within the quiz's opening window. Finish and submit before the quiz closes. The course announcement lists the weekly deadlines.",
+    "isRead": true,
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1796921620972"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6fcf856dbdebf52c23ed5e85"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Introduction to Artificial Intelligence materials; if you still have questions, feel free to send specific details.",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    },
+    "senderId": {
+      "$oid": "82c636e006a10db813fce795"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527800000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7dc3d0e92ed0d86e0bae38ec"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Web Development?",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "8bc71250e4ba1854ce16e5fe"
+    },
+    "senderId": {
+      "$oid": "15b4872065193f457d7799c7"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8616f99972278f47faaf5f33"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Software Engineering?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "31f68ca2415976ec62af0948"
+    },
+    "senderId": {
+      "$oid": "d6b25dcd8bfaf73a904486b5"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793613600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "955747daa1f696fab3829ef2"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Software Engineering materials; if you still have questions, feel free to send specific details.",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "15b4872065193f457d7799c7"
+    },
+    "senderId": {
+      "$oid": "31f68ca2415976ec62af0948"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527800000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9b7bfb67942c2d015c4288f4"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Introduction to Artificial Intelligence materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "25da1b94e5a690417d88f372"
+    },
+    "senderId": {
+      "$oid": "82c636e006a10db813fce795"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9fd161ad16a383e340001730"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Computer Networks materials; if you still have questions, feel free to send specific details.",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    },
+    "senderId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527800000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a23e6c10f9a4339e770d70e3"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Web Development?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "8bc71250e4ba1854ce16e5fe"
+    },
+    "senderId": {
+      "$oid": "87f4d171dbd52c36af4ed303"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a465b0cf9897ab6b563aec8b"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Web Development?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "8bc71250e4ba1854ce16e5fe"
+    },
+    "senderId": {
+      "$oid": "977bb853db6d8895beca75c7"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793613600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a58132b8d39b482fc110893b"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Web Development materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "15b4872065193f457d7799c7"
+    },
+    "senderId": {
+      "$oid": "8bc71250e4ba1854ce16e5fe"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bbf2588e062eb26c78aa3508"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Database Systems materials; if you still have questions, feel free to send specific details.",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "cffd31b345ac41ac48e5b2a9"
+    },
+    "senderId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527800000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bc87f356bb271ffd130294ba"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Introduction to Artificial Intelligence?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "82c636e006a10db813fce795"
+    },
+    "senderId": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c370faad7f1b0f735357a8df"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Software Engineering?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "31f68ca2415976ec62af0948"
+    },
+    "senderId": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c40f803bb1ae0b4914a89a7d"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Software Engineering materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    },
+    "senderId": {
+      "$oid": "31f68ca2415976ec62af0948"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c6398d6b60708f185e949c76"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Computer Networks?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "senderId": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793527200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c6cd82e33814abef4a049235"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Introduction to Artificial Intelligence?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "82c636e006a10db813fce795"
+    },
+    "senderId": {
+      "$oid": "b1291ac6349fab86499d31ac"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793613600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "df9714b11c5645b7f4136155"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Introduction to Artificial Intelligence?",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "82c636e006a10db813fce795"
+    },
+    "senderId": {
+      "$oid": "25da1b94e5a690417d88f372"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f1fcaf9ba87ac522de3f6e07"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Computer Networks materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    },
+    "senderId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793700600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f9d421a1de615546e476b3ac"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Dear Instructor, could you please clarify the assignment requirements for Programming Techniques?",
+    "isRead": true,
+    "recipientId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "senderId": {
+      "$oid": "48292c7e124c0b3b0a923a23"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793613600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "fe13d19e26c5cdfc2171013f"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "content": "Please review the guidelines in the Introduction to Artificial Intelligence materials; if you still have questions, feel free to send specific details.",
+    "isRead": false,
+    "recipientId": {
+      "$oid": "b1291ac6349fab86499d31ac"
+    },
+    "senderId": {
+      "$oid": "82c636e006a10db813fce795"
+    },
+    "sentAt": {
+      "$date": {
+        "$numberLong": "1793614200000"
+      }
+    }
+  }
+]

@@ -1,0 +1,1535 @@
+[
+  {
+    "_id": {
+      "$oid": "01ddc4fcfe328895fdb0b522"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789718400000"
+      }
+    },
+    "studentId": {
+      "$oid": "98e3e1c5b7b884cf0f622a4d"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0292c4f4b2d575724828c46a"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789632000000"
+      }
+    },
+    "studentId": {
+      "$oid": "b1291ac6349fab86499d31ac"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "081d179f1653bd47aab329d5"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789545600000"
+      }
+    },
+    "studentId": {
+      "$oid": "1060b38ccbbf18053d43b633"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "089b9c65cccc255e037b6a45"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789286400000"
+      }
+    },
+    "studentId": {
+      "$oid": "977bb853db6d8895beca75c7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0c7a5edbc886d95ee3f6f710"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "0751f894c79d315d601ac716"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1782806400000"
+      }
+    },
+    "studentId": {
+      "$oid": "1ed4e106e972b63246c3b060"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0d6123cdc2f2af38d0b4e24a"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789200000000"
+      }
+    },
+    "studentId": {
+      "$oid": "cffd31b345ac41ac48e5b2a9"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0d6be071bed3b7bb0c02ff0e"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789632000000"
+      }
+    },
+    "studentId": {
+      "$oid": "b974e5e4bdfe6d893e374f0c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0f0fad4ebefad5579e3e9c74"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789200000000"
+      }
+    },
+    "studentId": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "131048deb69cf0e047e65084"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789286400000"
+      }
+    },
+    "studentId": {
+      "$oid": "48292c7e124c0b3b0a923a23"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "15267b6bfcb07ab772c16893"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789891200000"
+      }
+    },
+    "studentId": {
+      "$oid": "98e3e1c5b7b884cf0f622a4d"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1635655520958ddd37db3bca"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789459200000"
+      }
+    },
+    "studentId": {
+      "$oid": "df6f4a311591794a703cddb1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1ab5f506490d005cd4b2bcea"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789804800000"
+      }
+    },
+    "studentId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1f8e239ed680c9c9a7b3e02e"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789200000000"
+      }
+    },
+    "studentId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "27917758611489172a6a1adc"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789804800000"
+      }
+    },
+    "studentId": {
+      "$oid": "d6b25dcd8bfaf73a904486b5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2c1348ee3d47c92d13868580"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789977600000"
+      }
+    },
+    "studentId": {
+      "$oid": "df6f4a311591794a703cddb1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "30c580f58960216114bfffc5"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789804800000"
+      }
+    },
+    "studentId": {
+      "$oid": "b1291ac6349fab86499d31ac"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3997ec5d767b1d84d6912345"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789718400000"
+      }
+    },
+    "studentId": {
+      "$oid": "15b4872065193f457d7799c7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4800eba4f1c26ea5022e0f75"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789632000000"
+      }
+    },
+    "studentId": {
+      "$oid": "1ed4e106e972b63246c3b060"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "493729a86dc7527dc4bf59fc"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789372800000"
+      }
+    },
+    "studentId": {
+      "$oid": "87f4d171dbd52c36af4ed303"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4a90ce106f58478f06060c2b"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789632000000"
+      }
+    },
+    "studentId": {
+      "$oid": "d6b25dcd8bfaf73a904486b5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4cd8f83dc621be6824e4520f"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789718400000"
+      }
+    },
+    "studentId": {
+      "$oid": "25da1b94e5a690417d88f372"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "54d686e7d85cb7a9d2e9800a"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789891200000"
+      }
+    },
+    "studentId": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5e6567cc52ccddf28c410b56"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789372800000"
+      }
+    },
+    "studentId": {
+      "$oid": "15b4872065193f457d7799c7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "602d23742a87f1188de6bbc5"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789286400000"
+      }
+    },
+    "studentId": {
+      "$oid": "d6b25dcd8bfaf73a904486b5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6106bf6fcba66784c346dde7"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789545600000"
+      }
+    },
+    "studentId": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "613cceb0d8bb77f9cc4b047a"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789372800000"
+      }
+    },
+    "studentId": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "62ab3642e9d413656088d080"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789200000000"
+      }
+    },
+    "studentId": {
+      "$oid": "87f4d171dbd52c36af4ed303"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "63b27ebba09e4d2bde58eb71"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "0751f894c79d315d601ac716"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1782720000000"
+      }
+    },
+    "studentId": {
+      "$oid": "1060b38ccbbf18053d43b633"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "643e950b285b61f7c4b37e3d"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789977600000"
+      }
+    },
+    "studentId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6482000b5d09bf28acd3c5d4"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789286400000"
+      }
+    },
+    "studentId": {
+      "$oid": "b974e5e4bdfe6d893e374f0c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "65eec882beb4004dbb8fad9f"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789804800000"
+      }
+    },
+    "studentId": {
+      "$oid": "df6f4a311591794a703cddb1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66d992c4bcb39cc0124cd4b6"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789718400000"
+      }
+    },
+    "studentId": {
+      "$oid": "1060b38ccbbf18053d43b633"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad2937f073ea7d4a082ee"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "studentId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796919955036"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad2937f073ea7d4a082ef"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "studentId": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796919955036"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad6d0e2ab8b0b1824a5b4"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "studentId": {
+      "$oid": "b35d5047b34f766ef9f763df"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921040614"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad6d0e2ab8b0b1824a5b5"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "studentId": {
+      "$oid": "48292c7e124c0b3b0a923a23"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921040644"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad6d1e2ab8b0b1824a5b6"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "studentId": {
+      "$oid": "87f4d171dbd52c36af4ed303"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921041090"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad6d1e2ab8b0b1824a5b7"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "studentId": {
+      "$oid": "cffd31b345ac41ac48e5b2a9"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921041140"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad6d1e2ab8b0b1824a5b8"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "studentId": {
+      "$oid": "977bb853db6d8895beca75c7"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921041576"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad6d1e2ab8b0b1824a5b9"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "studentId": {
+      "$oid": "b35d5047b34f766ef9f763df"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921041605"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7bee2ab8b0b1824a5d6"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "studentId": {
+      "$oid": "b1291ac6349fab86499d31ac"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921278044"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7bee2ab8b0b1824a5d7"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "studentId": {
+      "$oid": "15b4872065193f457d7799c7"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921278080"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7bee2ab8b0b1824a5d8"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "studentId": {
+      "$oid": "25da1b94e5a690417d88f372"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921278482"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7bee2ab8b0b1824a5d9"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "studentId": {
+      "$oid": "d6b25dcd8bfaf73a904486b5"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921278572"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7bee2ab8b0b1824a5da"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "studentId": {
+      "$oid": "df6f4a311591794a703cddb1"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921278918"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7bfe2ab8b0b1824a5db"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "studentId": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921279066"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7bfe2ab8b0b1824a5dc"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "studentId": {
+      "$oid": "1060b38ccbbf18053d43b633"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921279354"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7bfe2ab8b0b1824a5dd"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "studentId": {
+      "$oid": "b974e5e4bdfe6d893e374f0c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921279559"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7bfe2ab8b0b1824a5de"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "studentId": {
+      "$oid": "1ed4e106e972b63246c3b060"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921279804"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7c0e2ab8b0b1824a5df"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "studentId": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921280054"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7c0e2ab8b0b1824a5e0"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "studentId": {
+      "$oid": "98e3e1c5b7b884cf0f622a4d"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921280239"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad7c0e2ab8b0b1824a5e1"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "studentId": {
+      "$oid": "b1291ac6349fab86499d31ac"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1796921280557"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "730986b17ad0cbc64efb8096"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789545600000"
+      }
+    },
+    "studentId": {
+      "$oid": "25da1b94e5a690417d88f372"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "77d9197b5f668dc81347a482"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789891200000"
+      }
+    },
+    "studentId": {
+      "$oid": "48292c7e124c0b3b0a923a23"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "794fb79654014294525a949f"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789977600000"
+      }
+    },
+    "studentId": {
+      "$oid": "b974e5e4bdfe6d893e374f0c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7e91aba51d8c183e86970fba"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789286400000"
+      }
+    },
+    "studentId": {
+      "$oid": "b35d5047b34f766ef9f763df"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "83d2a85db233cbb226965850"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "0751f894c79d315d601ac716"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1782547200000"
+      }
+    },
+    "studentId": {
+      "$oid": "25da1b94e5a690417d88f372"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9122c148b09ab6e6d9e28b24"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789372800000"
+      }
+    },
+    "studentId": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9811bf6a158e0132402ec185"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789545600000"
+      }
+    },
+    "studentId": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a01c477e165aa8336a04ec32"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789286400000"
+      }
+    },
+    "studentId": {
+      "$oid": "b1291ac6349fab86499d31ac"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a16837ad242d87ca88bb3de3"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789545600000"
+      }
+    },
+    "studentId": {
+      "$oid": "87f4d171dbd52c36af4ed303"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a2c2de11ccff589f91072c5b"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789200000000"
+      }
+    },
+    "studentId": {
+      "$oid": "15b4872065193f457d7799c7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b005145a4b52aafb2f13df9d"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789459200000"
+      }
+    },
+    "studentId": {
+      "$oid": "b1291ac6349fab86499d31ac"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b336ec01d6a3498fb7c4b334"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789459200000"
+      }
+    },
+    "studentId": {
+      "$oid": "977bb853db6d8895beca75c7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b39f58d792da74587fed2727"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789632000000"
+      }
+    },
+    "studentId": {
+      "$oid": "977bb853db6d8895beca75c7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b54c1433dd0f15d6dae953a9"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789632000000"
+      }
+    },
+    "studentId": {
+      "$oid": "df6f4a311591794a703cddb1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ba08647ebf97ba88a3881038"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789718400000"
+      }
+    },
+    "studentId": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "baeb7da717ad2be4695dc087"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789459200000"
+      }
+    },
+    "studentId": {
+      "$oid": "b974e5e4bdfe6d893e374f0c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c22333af46f9cb08ec69070d"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789804800000"
+      }
+    },
+    "studentId": {
+      "$oid": "1ed4e106e972b63246c3b060"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c4e367e936028582f5b9c5f7"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789459200000"
+      }
+    },
+    "studentId": {
+      "$oid": "d6b25dcd8bfaf73a904486b5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cc4b522900c21da1e851b4f5"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789200000000"
+      }
+    },
+    "studentId": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cfc9f2a273cfd4e3f8173b9c"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789804800000"
+      }
+    },
+    "studentId": {
+      "$oid": "b974e5e4bdfe6d893e374f0c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d32dc097dc2b7d5171ffb2a6"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789891200000"
+      }
+    },
+    "studentId": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "dccc999dd8687f53a1e92434"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789891200000"
+      }
+    },
+    "studentId": {
+      "$oid": "1060b38ccbbf18053d43b633"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "df39f779608297bc94b9c9d3"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789372800000"
+      }
+    },
+    "studentId": {
+      "$oid": "cffd31b345ac41ac48e5b2a9"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "eb0b85fcbdb9ebb07bb80bd2"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789718400000"
+      }
+    },
+    "studentId": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "eb4d5ae8d4a63a9405405a2a"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789891200000"
+      }
+    },
+    "studentId": {
+      "$oid": "25da1b94e5a690417d88f372"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "edce933f069f58850629fc4a"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789545600000"
+      }
+    },
+    "studentId": {
+      "$oid": "15b4872065193f457d7799c7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f0fa742707383e7e74db43a2"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789372800000"
+      }
+    },
+    "studentId": {
+      "$oid": "25da1b94e5a690417d88f372"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f5a69989a8db7cbd2ddec9e3"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "0751f894c79d315d601ac716"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1782633600000"
+      }
+    },
+    "studentId": {
+      "$oid": "df6f4a311591794a703cddb1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f84c09713df017a300a515ba"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "enrolledAt": {
+      "$date": {
+        "$numberLong": "1789459200000"
+      }
+    },
+    "studentId": {
+      "$oid": "b35d5047b34f766ef9f763df"
+    }
+  }
+]

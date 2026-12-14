@@ -1,0 +1,45 @@
+# Environment variables & Schema
+.env
+.env.*
+!.env.example
+schema.json
+
+# Dependencies
+node_modules/
+
+# Runtime uploads & assets
+demo-assets/
+uploads/**
+!uploads/.gitkeep
+private-materials.local/
+*.local
+
+# Archives & Caches
+*.zip
+*.rar
+*.7z
+*.tar.gz
+.cache/
+.npm-cache/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Tests & Coverage
+tests/
+src/scripts/serveAiRagTest.js
+src/scripts/verifyAiQdrantLive.js
+coverage/
+.nyc_output/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
+.idea/

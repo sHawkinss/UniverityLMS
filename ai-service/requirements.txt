@@ -1,0 +1,38 @@
+# ==============================================================
+# University LMS - AI Service Python Dependencies
+# Tested with Python 3.13
+# Setup:
+#   python -m venv .venv
+#   .\.venv\Scripts\Activate.ps1        # Windows PowerShell
+#   pip install -r requirements.txt
+# ==============================================================
+
+# Web API & Request Validation
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+pydantic==2.14.4
+httpx==0.29.0
+python-dotenv==1.2.4
+
+# Document Parsing (PDF, DOCX, PPTX)
+pymupdf==2.2
+python-docx==1.2.0
+python-pptx==1.0.2
+
+# BGE-M3 Embeddings & Tokenization
+FlagEmbedding==1.4.2
+torch==2.15.0
+transformers==4.57.6
+huggingface_hub==0.36.2
+sentencepiece==0.2.3
+numpy==2.5.5
+
+# Vector Database (Qdrant)
+qdrant-client==1.19.1
+
+# LLM Grounded Generation (Gemini)
+google-genai==3.6.1
+
+# Testing
+pytest==9.2.0

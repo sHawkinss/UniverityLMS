@@ -1,0 +1,439 @@
+[
+  {
+    "_id": {
+      "$oid": "1060b38ccbbf18053d43b633"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789977600000"
+      }
+    },
+    "email": "student15@gmail.com",
+    "fullName": "Oscar Isaac",
+    "isActive": true,
+    "passwordHash": "$2b$12$11VU36EPKV2Qsx5Gigw7dutKbGeGii.YnpoSt6WduAlRtxvupUFfq",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "15b4872065193f457d7799c7"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789286400000"
+      }
+    },
+    "email": "student07@gmail.com",
+    "fullName": "George Clark",
+    "isActive": true,
+    "passwordHash": "$2b$12$yvHRKhYGXzMIp9GoXhNFsugzfYV0mNTB4R1lrs13yolgXWQu5R.1m",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "1d0896ec8cc60f07c79dfeb1"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1788768000000"
+      }
+    },
+    "email": "student01@gmail.com",
+    "fullName": "Alice Johnson",
+    "isActive": true,
+    "passwordHash": "$2b$12$XtseNPI37XXtq8frzUXDDOUPFdLDrrxxPVzPFQJVDZVq9Nnhmcz.i",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "1ed4e106e972b63246c3b060"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1790064000000"
+      }
+    },
+    "email": "student16@gmail.com",
+    "fullName": "Peter Parker",
+    "isActive": true,
+    "passwordHash": "$2b$12$7zdVVLpowv1bBCejf03do.rN9beBiASsugKplVIbho06fUneAoVf.",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "25da1b94e5a690417d88f372"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789804800000"
+      }
+    },
+    "email": "student13@gmail.com",
+    "fullName": "Michael Scott",
+    "isActive": true,
+    "passwordHash": "$2b$12$J1Gp3mHe8CpkQ4sx.18WbuulE.cEHYq9toTLjr/oDFLqI/bmM8qmy",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "2d27a055a18aed7ea5904bce"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789459200000"
+      }
+    },
+    "email": "student09@gmail.com",
+    "fullName": "Ian Malcolm",
+    "isActive": true,
+    "passwordHash": "$2b$12$7vbIKeWK07xihvXZg/NL/OaksXKI8Rrld14oVZAwoQodmmxrMHoN6",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "31f68ca2415976ec62af0948"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1788595200000"
+      }
+    },
+    "email": "instructor04@gmail.com",
+    "fullName": "Emily Watson",
+    "isActive": true,
+    "passwordHash": "$2b$12$0cA8nJL2hz62NPvznnuTeOTbPQm8hHVnY8cV5aEnE2XQdoT/pkEie",
+    "role": "Instructor",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1788422400000"
+      }
+    },
+    "email": "instructor02@gmail.com",
+    "fullName": "Sarah Jenkins",
+    "isActive": true,
+    "passwordHash": "$2b$12$kuIPqvOr4dsxGS94sc9dw.NKier.9cjk0rQ5V6wGWwAusN70leOgS",
+    "role": "Instructor",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "48292c7e124c0b3b0a923a23"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1788854400000"
+      }
+    },
+    "email": "student02@gmail.com",
+    "fullName": "Bob Smith",
+    "isActive": true,
+    "passwordHash": "$2b$12$1uWd4Wfsb4tyvuuRvJjDV.ELBIxUTFFpj.ngWS0yqw1fmNfMlbEAS",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "82c636e006a10db813fce795"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1788681600000"
+      }
+    },
+    "email": "instructor05@gmail.com",
+    "fullName": "Michael Taylor",
+    "isActive": true,
+    "passwordHash": "$2b$12$6BTcK8QSxzJZvsfnXL4mO.BBKwxZaYli11.QNbaA9RIqhVr4nMAYO",
+    "role": "Instructor",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "87f4d171dbd52c36af4ed303"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789113600000"
+      }
+    },
+    "email": "student05@gmail.com",
+    "fullName": "Ethan Hunt",
+    "isActive": true,
+    "passwordHash": "$2b$12$2o1m/xZKAjbGyP3WekG4ne3aEgwCWsVlz3Ybs9SRE8/ZRDLgOuZC.",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "8bc71250e4ba1854ce16e5fe"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1788508800000"
+      }
+    },
+    "email": "instructor03@gmail.com",
+    "fullName": "Robert Chen",
+    "isActive": true,
+    "passwordHash": "$2b$12$Z.1QQlxxkRdcAect0nbe2e5oKKo7aydH2yclm20ba6lYd4Ma0GxtO",
+    "role": "Instructor",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "977bb853db6d8895beca75c7"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789200000000"
+      }
+    },
+    "email": "student06@gmail.com",
+    "fullName": "Fiona Gallagher",
+    "isActive": true,
+    "passwordHash": "$2b$12$tF6Qu9XuVItPEoIEuIzCF.nymXwt28Ns0zVsn13gVlYNC9GkHHjoC",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "98e3e1c5b7b884cf0f622a4d"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1790150400000"
+      }
+    },
+    "email": "student17@gmail.com",
+    "fullName": "Quinn Fabray",
+    "isActive": true,
+    "passwordHash": "$2b$12$durspsJt5d0xtiRx2Sk2G.CWc7z4enKXwYgddMVReVK7m7gcX6s9y",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "a0ad1c7fdf9bebcf28969ce7"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789632000000"
+      }
+    },
+    "email": "student11@gmail.com",
+    "fullName": "Kevin Bacon",
+    "isActive": true,
+    "passwordHash": "$2b$12$9zkeBpY1zzcIrO.7Gs6yU.a59HmVknAoGGnpbr4HxhWekEEjXhsiK",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1788336000000"
+      }
+    },
+    "email": "instructor01@gmail.com",
+    "fullName": "David Miller",
+    "isActive": true,
+    "passwordHash": "$2b$12$A4TC.4fs3gGsjweSP.kf.OCqnfkggGTM2ka28gYSz1T2PiRgjcAwi",
+    "role": "Instructor",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "b1291ac6349fab86499d31ac"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789718400000"
+      }
+    },
+    "email": "student12@gmail.com",
+    "fullName": "Laura Croft",
+    "isActive": true,
+    "passwordHash": "$2b$12$rZnx8BIsrty.AmTxK4dCveJ/Olh/L3YpGLofUzSjJ1vnCg7R8kD3S",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "b35d5047b34f766ef9f763df"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789027200000"
+      }
+    },
+    "email": "student04@gmail.com",
+    "fullName": "Diana Prince",
+    "isActive": true,
+    "passwordHash": "$2b$12$Cq8kecHu.BKrpNOy01OfheCr8daIek5h/xixKUL0hZtqa1rgbipWu",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "b974e5e4bdfe6d893e374f0c"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789545600000"
+      }
+    },
+    "email": "student10@gmail.com",
+    "fullName": "Julia Roberts",
+    "isActive": true,
+    "passwordHash": "$2b$12$74Jte/SQiExK3cb6CaWdr.L2eXBc76gjtm4tJLpSnE4pg5Fy1btLW",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "c28180ba2ed7fdcc40cc4763"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1788163200000"
+      }
+    },
+    "email": "admin01@gmail.com",
+    "fullName": "Daniel Harris",
+    "isActive": true,
+    "passwordHash": "$2b$12$rP8YwvEf8CeehfR7eWqkueSnt1ELprEhWFowbkVb.uyBmHUo6iQuu",
+    "role": "Administrator",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "cffd31b345ac41ac48e5b2a9"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1788940800000"
+      }
+    },
+    "email": "student03@gmail.com",
+    "fullName": "Charlie Brown",
+    "isActive": true,
+    "passwordHash": "$2b$12$Byef1TvYDPV8zbyVDzsvreF2ZAIuh1BSDHbOD9Jpcbs/xTi8UAMyi",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "d6b25dcd8bfaf73a904486b5"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789372800000"
+      }
+    },
+    "email": "student08@gmail.com",
+    "fullName": "Hannah Abbott",
+    "isActive": true,
+    "passwordHash": "$2b$12$wzD4K7PgR7rBU5IHk0twnuoc3mNhKSwI/60z.iHSBfQkjHXkhnGzq",
+    "role": "Student",
+    "mustChangePassword": false
+  },
+  {
+    "_id": {
+      "$oid": "df6f4a311591794a703cddb1"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1789891200000"
+      }
+    },
+    "email": "student14@gmail.com",
+    "fullName": "Nina Williams",
+    "isActive": true,
+    "passwordHash": "$2b$12$xLk4NJbb034gLfNPYGosMuPdbONVcm2KLpgENqZisx//9u2MQNrlO",
+    "role": "Student",
+    "mustChangePassword": false
+  }
+]

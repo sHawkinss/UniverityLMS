@@ -1,0 +1,169 @@
+.lms-workspace.student-workspace {
+  --student-panel-padding: 24px;
+  --content-max-width: 1240px;
+  min-height: 100dvh;
+}
+
+.student-courses-page,
+.student-coursework-page {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+.student-page-heading h1 {
+  margin: 0;
+  font-size: clamp(23px, 2.5vw, 28px);
+  line-height: 1.3;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+:is(.student-course-catalog, .student-coursework-panel, .student-course-overview, .student-course-section > .lms-page) {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.student-course-catalog,
+.student-coursework-panel {
+  display: grid;
+  gap: 20px;
+}
+
+:is(.student-course-catalog, .student-coursework-panel, .student-course-heading, .student-course-section > .lms-page) {
+  padding: var(--student-panel-padding);
+}
+
+.student-course-catalog .student-course-empty,
+.student-coursework-panel .student-coursework-note {
+  margin: 0;
+  color: var(--student-muted);
+  font-size: 14px;
+}
+
+.student-course-catalog .student-course-empty {
+  padding: 22px 0;
+  text-align: center;
+}
+
+.student-coursework-query {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 1 520px;
+  min-width: 0;
+}
+
+.student-coursework-form .student-coursework-query > .lms-field { flex: 1; }
+.student-coursework-query > .lms-button { flex: none; }
+
+.student-coursework-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.student-coursework-results .lms-feed-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.student-coursework-result { min-width: 0; overflow-wrap: anywhere; }
+.student-coursework-result-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-bottom: 4px;
+  color: var(--student-muted);
+  font-size: 13px;
+}
+
+.student-coursework-result .student-coursework-result-title {
+  color: var(--student-blue);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.student-coursework-result p { margin: 4px 0 0; font-size: 14px; }
+
+.student-course-heading-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  color: var(--student-muted);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.student-course-heading { display: grid; gap: 6px; }
+.student-course-heading > p {
+  max-width: 78ch;
+  margin: 2px 0 0;
+  color: var(--student-muted);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.student-course-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 4px;
+  padding-inline: var(--student-panel-padding);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.student-course-tabs a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 14px;
+  border-bottom: 2px solid transparent;
+  color: var(--student-muted);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.student-course-tabs a:hover { background: var(--student-hover); }
+.student-course-tabs a[aria-current="page"] {
+  border-bottom-color: var(--student-blue);
+  color: var(--student-blue);
+}
+
+.student-course-tabs a:focus-visible { outline-offset: -3px; }
+.student-course-section { min-width: 0; }
+
+.quiz-take-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  gap: 18px;
+  align-items: start;
+}
+
+@media (max-width: 1140px) {
+  .course-outline-layout.has-outline .quiz-take-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+.student-material-dialog { border-radius: 4px; }
+.student-material-dialog::backdrop { backdrop-filter: none; }
+.student-material-dialog h2 { margin: 0; overflow-wrap: anywhere; }
+.student-material-preview p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+@media (max-width: 860px) {
+  .quiz-take-layout { grid-template-columns: minmax(0, 1fr); }
+
+}
+
+@media (max-width: 620px) {
+  .lms-workspace.student-workspace { --student-panel-padding: 12px; }
+  :is(.student-course-catalog, .student-coursework-panel) { gap: 16px; }
+  .student-course-tabs { padding-inline: 4px; }
+  .student-course-tabs a { padding-inline: 10px; }
+}

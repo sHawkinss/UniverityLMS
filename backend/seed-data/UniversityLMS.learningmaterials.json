@@ -1,0 +1,678 @@
+[
+  {
+    "_id": {
+      "$oid": "2c67ff07be58ff0c2c0f86a4"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "description": "Lecture slides covering core concepts with illustrative examples.",
+    "title": "Lecture: TCP/IP Model",
+    "type": "LectureNote",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1791795600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "57090c778d9ac3b8d6ac5e0c"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "description": "Lab exercises and reference documents for hands-on practice.",
+    "title": "Lab Material: Network Services",
+    "type": "Attachment",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1792832400000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "64c837f9d3d33bfd7b503b96"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "description": "Lab exercises and reference documents for hands-on practice.",
+    "title": "Lab Material: Indexing and Optimization",
+    "type": "Attachment",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1792832400000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a54c25fc41ded3917ff7442"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "0751f894c79d315d601ac716"
+    },
+    "description": "Lecture slides covering core concepts with illustrative examples.",
+    "title": "Lecture: Propositional Logic",
+    "type": "LectureNote",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1791709200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6ad8b8c04d7b0672eae5b092"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "description": "Recorded video lesson walking through the topic step by step.",
+    "title": "Video Lesson: Queries and Filtering",
+    "type": "Video",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1792314000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b10fcaa259da78e67663a92"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "title": "Week 03 — Lecture Notes: Loops and Functions",
+    "description": "Lecture notes and practice for Loops and Functions.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b10fcaa259da78e67663a92/download",
+    "fileName": "PRG101-week-03.pdf",
+    "fileSize": {
+      "$numberInt": "67043"
+    },
+    "storageKey": "5a9a0d1c-1104-4db0-bf50-e138533f8391.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796275370575"
+      }
+    },
+    "__v": {
+      "$numberInt": "2"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4cfe2ab8b0b1824a589"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "title": "Week 01 — Lecture Notes: Arrays and Complexity",
+    "description": "Lecture notes and practice for Arrays and Complexity.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4cfe2ab8b0b1824a589/download",
+    "fileName": "DSA201-week-01.pdf",
+    "fileSize": {
+      "$numberInt": "67273"
+    },
+    "storageKey": "659843e4-b439-4d64-ab92-acf9c322b73c.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920527619"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d0e2ab8b0b1824a58c"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "title": "Week 02 — Lecture Notes: Stacks and Queues",
+    "description": "Lecture notes and practice for Stacks and Queues.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4d0e2ab8b0b1824a58c/download",
+    "fileName": "DSA201-week-02.pdf",
+    "fileSize": {
+      "$numberInt": "67303"
+    },
+    "storageKey": "d41e5936-fe50-46c7-b5ae-ac2223f2dae6.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920528456"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d1e2ab8b0b1824a58f"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "title": "Week 03 — Lecture Notes: Linked Lists and Trees",
+    "description": "Lecture notes and practice for Linked Lists and Trees.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4d1e2ab8b0b1824a58f/download",
+    "fileName": "DSA201-week-03.pdf",
+    "fileSize": {
+      "$numberInt": "67152"
+    },
+    "storageKey": "5776f843-b0c8-4818-b13b-0eaf5ae802da.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920529139"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d1e2ab8b0b1824a592"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "title": "Week 04 — Lecture Notes: Graphs and Shortest Paths",
+    "description": "Lecture notes and practice for Graphs and Shortest Paths.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4d1e2ab8b0b1824a592/download",
+    "fileName": "DSA201-week-04.pdf",
+    "fileSize": {
+      "$numberInt": "67126"
+    },
+    "storageKey": "beac3d95-945f-45f6-b638-365715df210a.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920529847"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d2e2ab8b0b1824a595"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "title": "Week 01 — Lecture Notes: Classes, Objects and Encapsulation",
+    "description": "Lecture notes and practice for Classes, Objects and Encapsulation.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4d2e2ab8b0b1824a595/download",
+    "fileName": "OOP201-week-01.pdf",
+    "fileSize": {
+      "$numberInt": "67189"
+    },
+    "storageKey": "19b78c1f-597b-4238-ab04-b4a4d6537a26.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920530784"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d3e2ab8b0b1824a598"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "title": "Week 02 — Lecture Notes: Inheritance and Polymorphism",
+    "description": "Lecture notes and practice for Inheritance and Polymorphism.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4d3e2ab8b0b1824a598/download",
+    "fileName": "OOP201-week-02.pdf",
+    "fileSize": {
+      "$numberInt": "67239"
+    },
+    "storageKey": "971e15ca-00b0-4892-8b21-0643324c0dde.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920531897"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d4e2ab8b0b1824a59b"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "title": "Week 03 — Lecture Notes: Interfaces and Composition",
+    "description": "Lecture notes and practice for Interfaces and Composition.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4d4e2ab8b0b1824a59b/download",
+    "fileName": "OOP201-week-03.pdf",
+    "fileSize": {
+      "$numberInt": "67273"
+    },
+    "storageKey": "7a05a96e-9cd1-4957-8d8a-37c0c9872dea.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920532774"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d5e2ab8b0b1824a59e"
+    },
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "title": "Week 04 — Lecture Notes: Refactoring and Unit Testing",
+    "description": "Lecture notes and practice for Refactoring and Unit Testing.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4d5e2ab8b0b1824a59e/download",
+    "fileName": "OOP201-week-04.pdf",
+    "fileSize": {
+      "$numberInt": "67164"
+    },
+    "storageKey": "de55bd94-c9ed-469c-8017-71d74400006e.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920533658"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d6e2ab8b0b1824a5a1"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "title": "Week 01 — Lecture Notes: Variables and Data Types",
+    "description": "Lecture notes and practice for Variables and Data Types.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4d6e2ab8b0b1824a5a1/download",
+    "fileName": "PRG101-week-01.pdf",
+    "fileSize": {
+      "$numberInt": "66950"
+    },
+    "storageKey": "e840e428-edb5-487d-aa8e-2718a9ec35a1.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920534722"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d7e2ab8b0b1824a5a4"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "title": "Week 02 — Lecture Notes: Conditionals and Branching",
+    "description": "Lecture notes and practice for Conditionals and Branching.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4d7e2ab8b0b1824a5a4/download",
+    "fileName": "PRG101-week-02.pdf",
+    "fileSize": {
+      "$numberInt": "66941"
+    },
+    "storageKey": "62fb2982-3e87-40de-83da-f48b1c3b5a8a.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920535448"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d8e2ab8b0b1824a5a7"
+    },
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "title": "Week 04 — Lecture Notes: Arrays and Strings",
+    "description": "Lecture notes and practice for Arrays and Strings.",
+    "type": "LectureNote",
+    "fileUrl": "/api/student/materials/6b1ad4d8e2ab8b0b1824a5a7/download",
+    "fileName": "PRG101-week-04.pdf",
+    "fileSize": {
+      "$numberInt": "67108"
+    },
+    "storageKey": "49ead89d-f4bc-4d51-9b88-1e286ed05b94.pdf",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1796920536624"
+      }
+    },
+    "__v": {
+      "$numberInt": "1"
+    },
+    "aiAvailableForRag": false,
+    "aiIndexVersion": null,
+    "aiStatus": "none",
+    "aiTotalChunks": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "787a2f866c743bf1f3095756"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "description": "Lab exercises and reference documents for hands-on practice.",
+    "title": "Lab Material: Software Testing",
+    "type": "Attachment",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1792746000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9fba60e21d71bf376f3691cb"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "description": "Lab exercises and reference documents for hands-on practice.",
+    "title": "Lab Material: API Integration",
+    "type": "Attachment",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1792918800000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "aef3e7cd1e2d28f9d24a88a0"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "description": "Recorded video lesson walking through the topic step by step.",
+    "title": "Video Lesson: Routing and IP Addressing",
+    "type": "Video",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1792314000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "af5c36003418dc0add266fe8"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "description": "Lab exercises and reference documents for hands-on practice.",
+    "title": "Lab Material: Model Evaluation",
+    "type": "Attachment",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1792918800000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b015e8c096de17cc4569f74e"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "description": "Recorded video lesson walking through the topic step by step.",
+    "title": "Video Lesson: UML and Use Cases",
+    "type": "Video",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1792227600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b17992268545a022f803fb3e"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "description": "Lecture slides covering core concepts with illustrative examples.",
+    "title": "Lecture: Data Modeling",
+    "type": "LectureNote",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1791795600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c9ed5b72220bf0a4e035bd3a"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "description": "Lecture slides covering core concepts with illustrative examples.",
+    "title": "Lecture: AI Overview",
+    "type": "LectureNote",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1791882000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ce5a790e8165b4cb2bc0690b"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "description": "Lecture slides covering core concepts with illustrative examples.",
+    "title": "Lecture: Requirements Analysis",
+    "type": "LectureNote",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1791709200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cf4d3118b18960c548cc2a32"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "description": "Recorded video lesson walking through the topic step by step.",
+    "title": "Video Lesson: Supervised Learning",
+    "type": "Video",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1792400400000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d255c2225722eb68a433020c"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "description": "Recorded video lesson walking through the topic step by step.",
+    "title": "Video Lesson: React Components",
+    "type": "Video",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1792400400000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "eba28053f2a18c975adfb9d9"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseId": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "description": "Lecture slides covering core concepts with illustrative examples.",
+    "title": "Lecture: HTTP and REST",
+    "type": "LectureNote",
+    "uploadedAt": {
+      "$date": {
+        "$numberLong": "1791882000000"
+      }
+    }
+  }
+]

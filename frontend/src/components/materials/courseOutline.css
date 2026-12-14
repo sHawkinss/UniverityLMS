@@ -1,0 +1,185 @@
+.course-outline-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "location" "page";
+  gap: 18px 24px;
+  align-items: start;
+}
+
+.course-outline-layout.has-outline {
+  grid-template-columns: 248px minmax(0, 1fr);
+  grid-template-areas: "outline location" "outline page";
+  grid-template-rows: max-content minmax(0, 1fr);
+}
+
+.course-outline-content {
+  grid-area: page;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  min-width: 0;
+}
+
+.course-outline-location {
+  grid-area: location;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  min-width: 0;
+}
+
+.course-outline-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.course-outline-toggle:hover { background: var(--student-hover); }
+
+.course-outline-panel:not([hidden]) {
+  grid-area: outline;
+  position: sticky;
+  top: 16px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  max-height: calc(100dvh - 116px);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--student-surface-soft);
+}
+
+.course-outline-sidebar {
+  grid-area: outline;
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.course-outline-sidebar > .course-outline-panel:not([hidden]) {
+  grid-area: auto;
+  position: static;
+}
+
+.course-outline-heading {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-strong);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.course-outline-scroll {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-color: #7b8795 var(--student-surface-soft);
+  scrollbar-gutter: stable;
+}
+
+.course-outline-empty {
+  margin: 0;
+  padding: 14px 16px;
+  color: var(--student-muted);
+  font-size: 13px;
+}
+
+.course-outline-nav { padding: 6px 0; }
+
+.course-outline-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.course-outline-nav > ul > li + li { border-top: 1px solid var(--color-border-subtle); }
+
+.course-outline-group {
+  display: flex;
+  padding-inline: 4px;
+}
+
+.course-outline-nav :is(button, a, .course-outline-current) {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  min-height: 38px;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  font-size: 13px;
+  text-align: start;
+  text-decoration: none;
+}
+
+.course-outline-nav :is(button, a) {
+  cursor: pointer;
+}
+
+.course-outline-group > a {
+  flex: 1;
+  padding-inline-start: 4px;
+  font-weight: 600;
+}
+
+.course-outline-group .course-outline-disclosure {
+  display: grid;
+  width: 32px;
+  padding: 0;
+  place-items: center;
+}
+
+.course-outline-disclosure[aria-expanded="true"] svg { transform: rotate(90deg); }
+
+.course-outline-nav .course-outline-items { padding: 0 4px 6px 26px; }
+
+.course-outline-items :is(a, .course-outline-current) {
+  display: block;
+  width: 100%;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+
+.course-outline-nav :is(button, a):hover,
+.course-outline-nav :is(.course-outline-current, a[aria-current]) {
+  color: var(--student-navy);
+  background: #e9f0f7;
+}
+
+.course-outline-nav :is(.course-outline-current, a[aria-current]) { font-weight: 600; }
+.course-outline-nav :is(button, a):focus-visible { outline-offset: -2px; }
+
+.course-outline-nav .course-outline-group-button {
+  flex: 1;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.course-outline-group-button[aria-expanded="true"] svg { transform: rotate(90deg); }
+
+@media (max-width: 860px) {
+  .course-outline-layout.has-outline {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "location" "outline" "page";
+    grid-template-rows: none;
+  }
+
+  .course-outline-panel:not([hidden]) {
+    position: static;
+    max-height: min(280px, 45dvh);
+  }
+}

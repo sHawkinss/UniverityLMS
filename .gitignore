@@ -1,0 +1,108 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment variables (Bảo vệ bí mật và API keys)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+ai-service/.env
+ai-service/.env.*
+!ai-service/.env.example
+backend/schema.json
+schema.json
+
+# Runtime uploads & temporary files
+backend/uploads/**
+!backend/uploads/.gitkeep
+uploads/**
+!uploads/.gitkeep
+backend/private-materials.local/
+demo-assets/
+backend/demo-assets/
+
+# Archives & backups
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Python / AI Service runtime, caches, samples & heavy artifacts
+.venv/
+venv/
+ai-service/.venv/
+ai-service/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+ai-service/app/samples/
+ai-service/evaluation/
+qdrant_storage/
+
+# Editor & IDE
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Test & Coverage
+backend/.npm-cache/
+backend/.cache/
+frontend/.npm-cache/
+coverage/
+.nyc_output/
+tests/
+**/tests/
+test-results/
+playwright-report/
+blob-report/
+frontend/playwright.ai-rag.config.js
+backend/src/scripts/serveAiRagTest.js
+backend/src/scripts/verifyAiQdrantLive.js
+
+# Logs & System
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.DS_Store
+Thumbs.db
+
+# AI Agent & Documentation Governance
+.agent/
+.agents/
+.codex/
+.gemini/
+.impeccable/
+AGENTS.md
+DESIGN.md
+PRODUCT.md
+
+# Screenshots & Inspection captures
+screen*.png
+screen*.jpg
+screen*.jpeg
+
+docs
+/design-system/university-lms/
+frontend/test-results/
+report-screenshots/

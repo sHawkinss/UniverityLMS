@@ -1,0 +1,137 @@
+/* Forgot Password Dialog — Flat Educational Style (100% Black Ink, 4px Corners) */
+
+.recovery-description {
+  color: var(--color-text);
+  font-size: 13px;
+  line-height: 1.55;
+  margin-bottom: 18px;
+}
+
+.recovery-field label {
+  font-size: 13px;
+  color: var(--color-text);
+}
+
+.recovery-field input,
+.recovery-field textarea {
+  display: block;
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid var(--color-input-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+  outline: none;
+  transition: border-color 120ms ease;
+}
+
+.recovery-field input {
+  height: 38px;
+}
+
+.recovery-field textarea {
+  min-height: 84px;
+  resize: vertical;
+}
+
+.recovery-field input::placeholder,
+.recovery-field textarea::placeholder {
+  color: #52525B;
+  opacity: 1;
+}
+
+.recovery-field input:focus,
+.recovery-field textarea:focus {
+  border-color: var(--accent-strong);
+  box-shadow: 0 0 0 1px var(--accent-strong);
+}
+
+.recovery-field [aria-invalid="true"] {
+  border-color: var(--color-danger-accent);
+}
+
+.recovery-field :disabled {
+  opacity: 0.6;
+}
+
+.optional-label {
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+.recovery-count {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.recovery-note-field {
+  margin-bottom: 0;
+}
+
+.recovery-error {
+  margin-top: 14px;
+  margin-bottom: 0;
+}
+
+.recovery-result {
+  text-align: center;
+}
+
+.recovery-result-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-success-border);
+  background: var(--color-success-bg);
+  color: var(--color-text);
+}
+
+.recovery-result h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--color-text-strong);
+}
+
+.recovery-result > p {
+  color: var(--color-text);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.recovery-account {
+  margin: 18px 0 0;
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface-soft);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.recovery-account span {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--color-text);
+  font-size: 12px;
+}
+
+.recovery-account strong {
+  font-weight: 600;
+  color: var(--color-text-strong);
+}
+
+.auth-page .dialog-actions .primary-button {
+  width: auto;
+  min-height: 38px;
+  padding: 8px 16px;
+  font-size: 13px;
+}

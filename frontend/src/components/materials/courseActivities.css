@@ -1,0 +1,158 @@
+.course-activities {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+  padding: var(--student-panel-padding, var(--instructor-panel-padding, 24px));
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+:is(.course-activity-toolbar, .student-course-toolbar) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+:is(.course-activity-toolbar, .student-course-toolbar) .lms-field:has(input) { flex: 0 1 344px; }
+:is(.course-activity-toolbar, .student-course-toolbar) .lms-field:has(select) { flex: 0 1 164px; }
+:is(.course-activity-toolbar, .student-course-toolbar) :is(.lms-input, .lms-select) {
+  min-height: 44px;
+  font-size: 14px;
+}
+:is(.course-activity-toolbar, .student-course-toolbar) .lms-button { min-height: 44px; }
+
+.course-activity-toolbar--with-action {
+  display: grid;
+  grid-template-columns: minmax(0, 344px) minmax(0, 164px) minmax(max-content, 1fr);
+}
+
+.course-activity-toolbar--with-action > .lms-button { justify-self: end; }
+
+.course-activities :is(.material-week-group, .course-activity-row) { scroll-margin-top: 16px; }
+
+.course-activities .material-week-group summary {
+  min-height: 48px;
+  color: var(--color-text-strong);
+  background: var(--student-surface-soft);
+  font-size: 15px;
+}
+
+.course-activities .material-week-group summary:is(:hover, :focus) { background: #eaf0f6; }
+.course-activities .material-week-count {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--student-muted);
+  font-weight: 400;
+}
+
+.course-activity-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.course-activity-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 68px;
+  padding: 10px 16px;
+}
+
+.course-activity-row + .course-activity-row { border-top: 1px solid var(--color-border-subtle); }
+.course-activity-row:focus-within { background: var(--student-hover); }
+.course-activity-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  color: #0e7490;
+}
+
+.course-activity-icon[data-activity-type="assignments"] {
+  color: #be185d;
+}
+
+.course-activity-icon[data-activity-type="quizzes"] {
+  color: #6d28d9;
+}
+
+.course-activity-name { display: grid; justify-items: start; min-width: 0; }
+.course-activity-name > span,
+.course-activity-details,
+.course-activity-meta { color: var(--student-muted); font-size: 13px; }
+
+.course-activity-name .course-activity-title {
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--student-blue);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: start;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.course-activity-name .course-activity-title:hover,
+.course-activity-meta .course-activity-result-link:hover { text-decoration: underline; }
+
+.course-activity-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.course-activity-meta .course-activity-result-link {
+  color: var(--student-blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.course-activity-meta .lms-button { min-height: 40px; }
+
+.instructor-course-activities { container-type: inline-size; }
+
+.course-activity-details,
+.course-activity-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.course-activity-details {
+  gap: 4px 10px;
+  margin-top: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.course-activity-actions { justify-content: flex-end; gap: 6px; }
+.course-activity-actions .lms-button[aria-label] { min-width: 40px; }
+
+@container (max-width: 620px) {
+  .instructor-course-activities .course-activity-row { grid-template-columns: auto minmax(0, 1fr); }
+  .instructor-course-activities .course-activity-meta { grid-column: 2; justify-content: flex-start; }
+  .instructor-course-activities .course-activity-actions { justify-content: flex-start; }
+}
+
+@container (max-width: 520px) {
+  .course-activity-toolbar--with-action { grid-template-columns: minmax(0, 1fr) auto; }
+  .course-activity-toolbar--with-action .lms-field:has(select) { grid-row: 2; grid-column: 1 / -1; justify-self: start; }
+  .course-activity-toolbar--with-action > .lms-button { grid-row: 1; grid-column: 2; }
+}
+
+@media (max-width: 620px) {
+  :is(.course-activity-toolbar, .student-course-toolbar) .lms-field:has(input) { flex-basis: 100%; }
+  .course-activity-row { grid-template-columns: auto minmax(0, 1fr); gap: 6px 10px; padding: 10px 12px; }
+  .course-activity-meta { grid-column: 2; justify-content: flex-start; }
+}

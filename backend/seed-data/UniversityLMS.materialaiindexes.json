@@ -1,0 +1,1644 @@
+[
+  {
+    "_id": {
+      "$oid": "6b10e11b7ced8e5e5dd7754a"
+    },
+    "materialId": {
+      "$oid": "6b10e11adb6744ed1c664278"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796275057834"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "1"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796268315005"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796274128023"
+      }
+    },
+    "fileName": "PecinovskyOOP.pdf",
+    "fileSize": {
+      "$numberInt": "6209574"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "0c2369e9-78ee-442f-996d-4306740cb02e.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796275057834"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b10f7d57ced8e5e5dd78390"
+    },
+    "materialId": {
+      "$oid": "6b03bb474a0f785829e7145d"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796274132002"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796274132002"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796274132002"
+      }
+    },
+    "fileName": null,
+    "fileSize": null,
+    "fileType": null,
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": null,
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796274132002"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b10f7d97ced8e5e5dd78391"
+    },
+    "materialId": {
+      "$oid": "b975fb846d9a5fb594f08508"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796274136040"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796274136040"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796274136040"
+      }
+    },
+    "fileName": null,
+    "fileSize": null,
+    "fileType": null,
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": null,
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796274136040"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b10f7db7ced8e5e5dd78392"
+    },
+    "materialId": {
+      "$oid": "d3ca1009121689f42afd8f69"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796274138631"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796274138631"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796274138631"
+      }
+    },
+    "fileName": null,
+    "fileSize": null,
+    "fileType": null,
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": null,
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796274138631"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b10f7dd7ced8e5e5dd78393"
+    },
+    "materialId": {
+      "$oid": "1e1d580c1e0ea82ed1da90bc"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796274140964"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796274140964"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796274140964"
+      }
+    },
+    "fileName": null,
+    "fileSize": null,
+    "fileType": null,
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": null,
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796274140964"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b10f7e37ced8e5e5dd78394"
+    },
+    "materialId": {
+      "$oid": "6b0a73eaaecb370eed3cb9bc"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796275057967"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "1"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796274146225"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796274146225"
+      }
+    },
+    "fileName": null,
+    "fileSize": null,
+    "fileType": null,
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": null,
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796275057967"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b10f8107ced8e5e5dd783ad"
+    },
+    "materialId": {
+      "$oid": "6b10f80faaaa62b3af9e9e06"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796275058088"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "1"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796274191185"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796274777365"
+      }
+    },
+    "fileName": "PecinovskyOOP.pdf",
+    "fileSize": {
+      "$numberInt": "6209574"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "f0864beb-b3cc-402d-bb2a-66c1da0fc405.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796275058088"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b10fa697ced8e5e5dd784b5"
+    },
+    "materialId": {
+      "$oid": "6b10fa68aaaa62b3af9e9e09"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796275058233"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "1"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796274792539"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796274928645"
+      }
+    },
+    "fileName": "PecinovskyOOP.pdf",
+    "fileSize": {
+      "$numberInt": "6209574"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "fed39a83-7129-4cdc-a8d2-d2386bd1e785.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796275058233"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b10fb997ced8e5e5dd78538"
+    },
+    "materialId": {
+      "$oid": "6b10fb98259da78e67663a8f"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796275313418"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "6"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796275096461"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796275215699"
+      }
+    },
+    "fileName": "PecinovskyOOP.pdf",
+    "fileSize": {
+      "$numberInt": "6209574"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "1"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "75a59627-11b5-4125-878f-07ac7e56b12e.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796275313418"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b10fcab7ced8e5e5dd785c3"
+    },
+    "materialId": {
+      "$oid": "6b10fcaa259da78e67663a92"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": null,
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": {
+      "$date": {
+        "$numberLong": "1796922765250"
+      }
+    },
+    "cleanupStatus": "pending",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796275370704"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "PRG101-week-03.pdf",
+    "fileSize": {
+      "$numberInt": "67043"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "1"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "5a9a0d1c-1104-4db0-bf50-e138533f8391.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922765250"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b123ed87ced8e5e5dd81d01"
+    },
+    "materialId": {
+      "$oid": "6b123ed879df02f68114002c"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796373258412"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "72"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796357848684"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796369763409"
+      }
+    },
+    "fileName": "PecinovskyOOP.pdf",
+    "fileSize": {
+      "$numberInt": "6209574"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": "AI Service is currently busy or temporarily unavailable.",
+    "pendingIndexVersion": null,
+    "storageKey": "2fa08379-d355-487e-a9d9-e21526a3157c.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796373258413"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b126da17ced8e5e5dd8338a"
+    },
+    "materialId": {
+      "$oid": "6b126da179df02f68114002d"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796373236155"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "1"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796369825515"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796373235585"
+      }
+    },
+    "fileName": "PecinovskyOOP.pdf",
+    "fileSize": {
+      "$numberInt": "6209574"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": null,
+    "lastIngestionError": "AI Service is currently busy or temporarily unavailable.",
+    "pendingIndexVersion": null,
+    "storageKey": "31a04ca2-50cf-4407-8952-1e46aca9dc94.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796373236156"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b127b0b7ced8e5e5dd83ad9"
+    },
+    "materialId": {
+      "$oid": "6b127b0b79df02f68114002e"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": null,
+    "cleanupAttempts": {
+      "$numberInt": "100"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "failed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796373259241"
+      }
+    },
+    "deletedAt": {
+      "$date": {
+        "$numberLong": "1796374105461"
+      }
+    },
+    "fileName": "PecinovskyOOP.pdf",
+    "fileSize": {
+      "$numberInt": "6209574"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": true,
+    "lastCleanupError": "AI Service is unreachable.",
+    "lastIngestionError": "AI Service is currently busy or temporarily unavailable.",
+    "pendingIndexVersion": null,
+    "storageKey": "58fdf868-6c1c-4d1d-b9cc-28e42377f4cc.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796396499483"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d0ef46f943997d6860"
+    },
+    "materialId": {
+      "$oid": "6b1ad4cfe2ab8b0b1824a589"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922764272"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920527738"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "DSA201-week-01.pdf",
+    "fileSize": {
+      "$numberInt": "67273"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "659843e4-b439-4d64-ab92-acf9c322b73c.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922764272"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d1ef46f943997d6861"
+    },
+    "materialId": {
+      "$oid": "6b1ad4d0e2ab8b0b1824a58c"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922764855"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920528558"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "DSA201-week-02.pdf",
+    "fileSize": {
+      "$numberInt": "67303"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "d41e5936-fe50-46c7-b5ae-ac2223f2dae6.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922764855"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d1ef46f943997d6862"
+    },
+    "materialId": {
+      "$oid": "6b1ad4d1e2ab8b0b1824a58f"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922765441"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920529244"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "DSA201-week-03.pdf",
+    "fileSize": {
+      "$numberInt": "67152"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "5776f843-b0c8-4818-b13b-0eaf5ae802da.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922765441"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d2ef46f943997d6863"
+    },
+    "materialId": {
+      "$oid": "6b1ad4d1e2ab8b0b1824a592"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922766022"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920529949"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "DSA201-week-04.pdf",
+    "fileSize": {
+      "$numberInt": "67126"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "beac3d95-945f-45f6-b638-365715df210a.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922766022"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d3ef46f943997d6864"
+    },
+    "materialId": {
+      "$oid": "6b1ad4d2e2ab8b0b1824a595"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922764235"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920530918"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "OOP201-week-01.pdf",
+    "fileSize": {
+      "$numberInt": "67189"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "19b78c1f-597b-4238-ab04-b4a4d6537a26.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922764235"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d4ef46f943997d6865"
+    },
+    "materialId": {
+      "$oid": "6b1ad4d3e2ab8b0b1824a598"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922764783"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920532031"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "OOP201-week-02.pdf",
+    "fileSize": {
+      "$numberInt": "67239"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "971e15ca-00b0-4892-8b21-0643324c0dde.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922764783"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d5ef46f943997d6866"
+    },
+    "materialId": {
+      "$oid": "6b1ad4d4e2ab8b0b1824a59b"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922765325"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920532906"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "OOP201-week-03.pdf",
+    "fileSize": {
+      "$numberInt": "67273"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "7a05a96e-9cd1-4957-8d8a-37c0c9872dea.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922765325"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d6ef46f943997d6867"
+    },
+    "materialId": {
+      "$oid": "6b1ad4d5e2ab8b0b1824a59e"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922765875"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920533792"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "OOP201-week-04.pdf",
+    "fileSize": {
+      "$numberInt": "67164"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "de55bd94-c9ed-469c-8017-71d74400006e.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922765875"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d7ef46f943997d6868"
+    },
+    "materialId": {
+      "$oid": "6b1ad4d6e2ab8b0b1824a5a1"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922764167"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920534831"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "PRG101-week-01.pdf",
+    "fileSize": {
+      "$numberInt": "66950"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "e840e428-edb5-487d-aa8e-2718a9ec35a1.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922764167"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d8ef46f943997d6869"
+    },
+    "materialId": {
+      "$oid": "6b1ad4d7e2ab8b0b1824a5a4"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922764710"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920535558"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "PRG101-week-02.pdf",
+    "fileSize": {
+      "$numberInt": "66941"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "62fb2982-3e87-40de-83da-f48b1c3b5a8a.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922764710"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad4d9ef46f943997d686a"
+    },
+    "materialId": {
+      "$oid": "6b1ad4d8e2ab8b0b1824a5a7"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "activeIndexVersion": null,
+    "activeStorageKey": null,
+    "activeTotalChunks": {
+      "$numberInt": "0"
+    },
+    "availableForRag": false,
+    "cleanedAt": {
+      "$date": {
+        "$numberLong": "1796922765774"
+      }
+    },
+    "cleanupAttempts": {
+      "$numberInt": "0"
+    },
+    "cleanupLockToken": null,
+    "cleanupLockedAt": null,
+    "cleanupNextRetryAt": null,
+    "cleanupStatus": "completed",
+    "courseId": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1796920536734"
+      }
+    },
+    "deletedAt": null,
+    "fileName": "PRG101-week-04.pdf",
+    "fileSize": {
+      "$numberInt": "67108"
+    },
+    "fileType": "pdf",
+    "ingestionAttempts": {
+      "$numberInt": "0"
+    },
+    "ingestionLockToken": null,
+    "ingestionLockedAt": null,
+    "ingestionMaxAttempts": {
+      "$numberInt": "5"
+    },
+    "ingestionNextRetryAt": null,
+    "ingestionStatus": "none",
+    "isDeleted": false,
+    "lastCleanupError": null,
+    "lastIngestionError": null,
+    "pendingIndexVersion": null,
+    "storageKey": "49ead89d-f4bc-4d51-9b88-1e286ed05b94.pdf",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1796922765774"
+      }
+    },
+    "verifiedAt": null,
+    "versionSequence": {
+      "$numberInt": "0"
+    }
+  }
+]

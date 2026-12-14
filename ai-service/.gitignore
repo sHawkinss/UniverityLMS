@@ -1,0 +1,38 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python caches & compiled bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Archives & backups
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Heavy sample documents, checkpoints, evaluation & tests
+app/samples/
+evaluation/
+tests/
+qdrant_storage/
+
+# Logs & OS / Editor
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

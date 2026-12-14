@@ -1,0 +1,129 @@
+[
+  {
+    "_id": {
+      "$oid": "0751f894c79d315d601ac716"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseCode": "MTH099",
+    "courseName": "Discrete Mathematics",
+    "description": "Logic, sets, relations, combinatorics, and graph theory for computer science.",
+    "isActive": false,
+    "instructorId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad2937f073ea7d4a082ec"
+    },
+    "courseCode": "DSA201",
+    "courseName": "Data Structures and Algorithms",
+    "description": "Arrays, linked lists, stacks, queues, trees, graphs, searching, sorting, and algorithm complexity.",
+    "instructorId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "isActive": true
+  },
+  {
+    "_id": {
+      "$oid": "6b1ad2937f073ea7d4a082ed"
+    },
+    "courseCode": "OOP201",
+    "courseName": "Object-Oriented Programming",
+    "description": "Classes and objects, encapsulation, inheritance, polymorphism, interfaces, and composition.",
+    "instructorId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    },
+    "isActive": true
+  },
+  {
+    "_id": {
+      "$oid": "a462dbb12dd5befa36bf130c"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseCode": "PRG101",
+    "courseName": "Programming Techniques",
+    "description": "Data types, control flow, loops, functions, and algorithmic problem-solving mindset.",
+    "isActive": true,
+    "instructorId": {
+      "$oid": "a335a07623f0e76127e0b522"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b5a315ba87267c62667a1189"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseCode": "AI201",
+    "courseName": "Introduction to Artificial Intelligence",
+    "description": "AI concepts, machine learning fundamentals, data processing, and model evaluation.",
+    "isActive": true,
+    "instructorId": null
+  },
+  {
+    "_id": {
+      "$oid": "c40f7b3cb5e7a713cc0e95d3"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseCode": "NET201",
+    "courseName": "Computer Networks",
+    "description": "Network architectures, IP addressing, TCP/UDP, DNS, and communication security.",
+    "isActive": true,
+    "instructorId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c7c1d3bfacb4b0affbd4df73"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseCode": "SWE301",
+    "courseName": "Software Engineering",
+    "description": "Requirements, use cases, architecture, testing, and software development lifecycles.",
+    "isActive": true,
+    "instructorId": {
+      "$oid": "31f68ca2415976ec62af0948"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d36830446a8aacb08126a070"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseCode": "DB201",
+    "courseName": "Database Systems",
+    "description": "Data modeling, query languages, indexing strategies, and database system design.",
+    "isActive": true,
+    "instructorId": {
+      "$oid": "3cd9bd9aa606c8cafc0455e2"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "fc179c0f258a8313305b2929"
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "courseCode": "WEB301",
+    "courseName": "Web Development",
+    "description": "HTTP, React, RESTful APIs, and full-stack web application development.",
+    "isActive": true,
+    "instructorId": {
+      "$oid": "8bc71250e4ba1854ce16e5fe"
+    }
+  }
+]

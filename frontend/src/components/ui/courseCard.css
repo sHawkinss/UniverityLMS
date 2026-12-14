@@ -1,0 +1,62 @@
+.portal-course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lms-workspace .portal-course-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgb(32 50 71 / 7%);
+  text-decoration: none;
+}
+
+.lms-workspace .portal-course-card:hover {
+  border-color: #a4b2c1;
+  background: #f8fafc;
+  text-decoration: none;
+}
+
+.portal-course-card-body {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  padding: 16px 18px 36px;
+}
+
+.portal-course-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  color: var(--student-muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.portal-course-card .portal-course-card-title {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.portal-course-card:hover .portal-course-card-title { text-decoration: underline; }
+
+@media (max-width: 900px) {
+  .portal-course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 620px) {
+  .portal-course-grid { grid-template-columns: minmax(0, 1fr); }
+}

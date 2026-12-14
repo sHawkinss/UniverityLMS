@@ -1,0 +1,265 @@
+.session-page {
+  min-height: 100dvh;
+  padding: 32px 16px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-ui);
+  background: var(--color-page);
+  color: #111111;
+}
+
+.session-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  display: grid;
+  gap: 16px;
+}
+
+.session-brand {
+  font-size: 13px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.session-card h1 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000000;
+}
+
+.session-card p {
+  line-height: 1.5;
+  color: #111111;
+  font-size: 14px;
+}
+
+.session-notice {
+  background: #FEF3C7;
+  border: 1px solid #FCD34D;
+  border-left: 3px solid #D97706;
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.session-hint {
+  font-size: 12px;
+  color: #111111;
+}
+
+.session-form {
+  display: grid;
+  gap: 14px;
+}
+
+.session-field {
+  display: grid;
+  gap: 5px;
+}
+
+.session-field label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #111111;
+}
+
+.session-field input,
+.session-field textarea,
+.session-field select {
+  width: 100%;
+  height: 38px;
+  padding: 0 11px;
+  border: 1px solid #71717A;
+  border-radius: 4px;
+  background: #FFFFFF;
+  color: #111111;
+  font: inherit;
+  font-size: 14px;
+}
+
+.session-field input:focus {
+  outline: none;
+  border-color: var(--accent-strong);
+  box-shadow: 0 0 0 1px var(--accent-strong);
+}
+
+.session-password {
+  display: flex;
+  gap: 8px;
+}
+
+.session-password input {
+  min-width: 0;
+}
+
+.session-password input[type="password"]::-ms-reveal {
+  display: none;
+}
+
+.session-page button,
+.session-logout button {
+  height: 38px;
+  padding: 0 14px;
+  border: 1px solid #A1A1AA;
+  border-radius: 4px;
+  background: #FFFFFF;
+  color: #111111;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.session-page button:hover:not(:disabled),
+.session-logout button:hover:not(:disabled) {
+  background: #F4F4F5;
+  border-color: #111111;
+}
+
+.session-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.session-error {
+  color: #111111;
+  background: #FEE2E2;
+  border: 1px solid #FCA5A5;
+  border-left: 3px solid #DC2626;
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.session-success {
+  color: #111111;
+  background: #DCFCE7;
+  border: 1px solid #86EFAC;
+  border-left: 3px solid #16A34A;
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.session-footer-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #E4E4E7;
+}
+
+.session-logout {
+  display: inline-grid;
+  gap: 6px;
+}
+
+.session-logout [role=alert] {
+  color: #111111;
+  background: #FEE2E2;
+  border-left: 2px solid #DC2626;
+  padding: 4px 8px;
+  font-size: 12px;
+  max-width: 300px;
+}
+
+.session-page :focus-visible {
+  outline: 2px solid #111111;
+  outline-offset: 2px;
+}
+
+.password-route { min-height: 100dvh; }
+
+.dialog.portal-password-dialog {
+  --password-dialog-padding: 24px;
+  border-radius: 4px;
+}
+.dialog.portal-password-dialog::backdrop { backdrop-filter: none; }
+
+.portal-password-dialog :is(.dialog-header, .dialog-body) {
+  padding: 16px var(--password-dialog-padding);
+}
+
+.portal-password-dialog .dialog-header {
+  align-items: center;
+  background: var(--student-surface-soft);
+}
+
+.portal-password-dialog .dialog-header h2 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.portal-password-dialog .dialog-actions {
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 12px var(--password-dialog-padding);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.portal-password-dialog .dialog-actions .lms-button--md {
+  min-height: 38px;
+  font-size: 13px;
+}
+
+.portal-password-dialog .lms-button--primary {
+  border: 1px solid var(--color-input-border);
+  color: var(--color-text-strong);
+}
+
+.portal-password-dialog .lms-button--primary:hover:not(:disabled) {
+  border-color: var(--student-muted);
+  color: var(--color-text-strong);
+}
+
+.portal-password-dialog .dialog-body > p { margin: 0 0 14px; }
+.portal-password-dialog .session-hint { margin: 0; color: var(--student-muted); }
+
+.portal-password-dialog .session-field input {
+  min-height: 42px;
+  border-color: var(--color-input-border);
+  color: var(--color-text);
+}
+
+.portal-password-dialog .session-field input:focus {
+  border-color: var(--color-focus);
+  background: var(--student-surface-soft);
+  box-shadow: 0 0 0 1px var(--color-focus);
+}
+
+.portal-password-dialog .session-password > button {
+  min-width: 64px;
+  padding: 0 10px;
+  border: 1px solid var(--color-input-border);
+  border-radius: 4px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.portal-password-dialog .session-password > button:hover { background: var(--student-hover); }
+
+@media (max-width: 620px) {
+  .dialog.portal-password-dialog { --password-dialog-padding: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog.portal-password-dialog[open] { animation: none; }
+}
+
+@media (max-width: 480px) {
+  .session-card {
+    padding: 20px;
+  }
+}

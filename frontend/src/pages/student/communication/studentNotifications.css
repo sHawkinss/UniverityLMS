@@ -1,0 +1,99 @@
+.portal-header .student-notifications-trigger {
+  border: 0;
+  background: transparent;
+}
+
+.dialog.student-notifications {
+  width: 560px;
+  max-width: calc(100% - 32px);
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+}
+
+.dialog.student-notifications[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.dialog.student-notifications::backdrop { backdrop-filter: none; }
+
+.student-notifications .dialog-header {
+  flex-shrink: 0;
+  align-items: center;
+  padding: 12px 20px;
+  background: var(--student-surface-soft);
+}
+
+.student-notifications .dialog-header h2 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.student-notifications-content {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.student-notifications-feedback { margin: 16px 20px; }
+
+.student-notifications-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.student-notifications-list > li + li { border-top: 1px solid var(--color-border-subtle); }
+
+.student-notification {
+  position: relative;
+  display: grid;
+  gap: 5px;
+  padding: 12px 20px;
+  overflow-wrap: anywhere;
+}
+
+.student-notification:is(:hover, :focus-within) { background: var(--student-hover); }
+
+.student-notifications .student-notification-title {
+  color: var(--student-blue);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.student-notification-title::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.student-notification-title:focus-visible { outline: none; }
+.student-notification-title:focus-visible::after {
+  outline: 2px solid var(--color-focus);
+  outline-offset: -2px;
+}
+
+.student-notification:hover .student-notification-title { text-decoration: underline; }
+
+.student-notification-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  color: var(--student-muted);
+  font-size: 12px;
+}
+
+.student-notification-preview {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: var(--color-text);
+  font-size: 13px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog.student-notifications[open] { animation: none; }
+}
